@@ -99,7 +99,7 @@ pipx_packages:
   jedi-language-server: "*"
   neovim-remote: "*"
   nox: "2026.12.24"
-  poetry: "2.5.3"
+  poetry: "2.5.4"
   reuse: "*"
   uv: "0.13.6"
   # vmmgr is not on PyPI and our current pipx role can't handle installing packages from local source
